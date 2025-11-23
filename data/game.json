@@ -1,0 +1,24 @@
+[
+  {
+    "gameid": 1,
+    "name": "Game 1",
+    "steps": [
+        {"stepNumber": 1, "text": "..."},
+        {"stepNumber": 2, "text": "..."},
+        {"stepNumber": 3, "text": "..."}
+    ],
+    "final_chance": {"info": "Final hint"},
+    "answer": {"info": "Disease Name"}
+  },
+  {
+    "gameid": 2,
+    "name": "Game 2",
+    "steps": [
+        {"stepNumber": 1, "text": "..."},
+        {"stepNumber": 2, "text": "..."},
+        {"stepNumber": 3, "text": "..."}
+    ],
+    "final_chance": {"info": "Final hint 2"},
+    "answer": {"info": "Another Disease"}
+  }
+]

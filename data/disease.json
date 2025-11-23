@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "type": "anterior",
+    "name": "Disease A",
+    "image": "images/diseaseA.jpg",
+    "label": "",
+    "info_points": ["Point 1", "Point 2", "Point 3"]
+  },
+  {
+    "id": 2,
+    "type": "posterior",
+    "name": "Disease B",
+    "image": "images/diseaseB.jpg",
+    "label": "",
+    "info_points": ["Point 1", "Point 2", "Point 3"]
+  }
+]
